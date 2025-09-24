@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\2023202060011\\source\\repos\\atividade 23 09\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{02F125EC-077C-4A32-8BB1-E0894976B694}|atividade 23 09.csproj|c:\\users\\2023202060011\\source\\repos\\atividade 23 09\\controllers\\empresacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F125EC-077C-4A32-8BB1-E0894976B694}|atividade 23 09.csproj|solutionrelative:controllers\\empresacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F125EC-077C-4A32-8BB1-E0894976B694}|atividade 23 09.csproj|c:\\users\\2023202060011\\source\\repos\\atividade 23 09\\models\\empresaclasse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F125EC-077C-4A32-8BB1-E0894976B694}|atividade 23 09.csproj|solutionrelative:models\\empresaclasse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F125EC-077C-4A32-8BB1-E0894976B694}|atividade 23 09.csproj|c:\\users\\2023202060011\\source\\repos\\atividade 23 09\\models\\dtos\\empresadtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F125EC-077C-4A32-8BB1-E0894976B694}|atividade 23 09.csproj|solutionrelative:models\\dtos\\empresadtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F125EC-077C-4A32-8BB1-E0894976B694}|atividade 23 09.csproj|c:\\users\\2023202060011\\source\\repos\\atividade 23 09\\data\\appdatacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F125EC-077C-4A32-8BB1-E0894976B694}|atividade 23 09.csproj|solutionrelative:data\\appdatacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F125EC-077C-4A32-8BB1-E0894976B694}|atividade 23 09.csproj|c:\\users\\2023202060011\\source\\repos\\atividade 23 09\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F125EC-077C-4A32-8BB1-E0894976B694}|atividade 23 09.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmpresaController.cs",
+              "DocumentMoniker": "C:\\Users\\2023202060011\\source\\repos\\atividade 23 09\\Controllers\\EmpresaController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmpresaController.cs",
+              "ToolTip": "C:\\Users\\2023202060011\\source\\repos\\atividade 23 09\\Controllers\\EmpresaController.cs",
+              "RelativeToolTip": "Controllers\\EmpresaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T01:05:34.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmpresaClasse.cs",
+              "DocumentMoniker": "C:\\Users\\2023202060011\\source\\repos\\atividade 23 09\\Models\\EmpresaClasse.cs",
+              "RelativeDocumentMoniker": "Models\\EmpresaClasse.cs",
+              "ToolTip": "C:\\Users\\2023202060011\\source\\repos\\atividade 23 09\\Models\\EmpresaClasse.cs",
+              "RelativeToolTip": "Models\\EmpresaClasse.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T01:11:17.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmpresaDtos.cs",
+              "DocumentMoniker": "C:\\Users\\2023202060011\\source\\repos\\atividade 23 09\\Models\\Dtos\\EmpresaDtos.cs",
+              "RelativeDocumentMoniker": "Models\\Dtos\\EmpresaDtos.cs",
+              "ToolTip": "C:\\Users\\2023202060011\\source\\repos\\atividade 23 09\\Models\\Dtos\\EmpresaDtos.cs",
+              "RelativeToolTip": "Models\\Dtos\\EmpresaDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T01:09:09.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appDataContext.cs",
+              "DocumentMoniker": "C:\\Users\\2023202060011\\source\\repos\\atividade 23 09\\Data\\appDataContext.cs",
+              "RelativeDocumentMoniker": "Data\\appDataContext.cs",
+              "ToolTip": "C:\\Users\\2023202060011\\source\\repos\\atividade 23 09\\Data\\appDataContext.cs",
+              "RelativeToolTip": "Data\\appDataContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T01:10:07.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\2023202060011\\source\\repos\\atividade 23 09\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\2023202060011\\source\\repos\\atividade 23 09\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T01:31:03.6Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
